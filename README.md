@@ -48,10 +48,10 @@ Your TODO list:
 ```
 
 ## File Overview
-- `main.py` - The entry point for the app.
-- `create_todo.py` - Handles adding new TODOs.
-- `add_todo.py`, `update_todo.py`, `delete_todo.py` - For other task operations (if you want to expand the app).
-- `todo_list.txt` - Where your tasks are saved.
+- [`main.py`](https://github.com/Sachither/CLI-TODO_App/blob/main/main.py) - The entry point for the app.
+- [`create_todo.py`](https://github.com/Sachither/CLI-TODO_App/blob/main/create_todo.py) - Handles adding new TODOs.
+- [`add_todo.py`](https://github.com/Sachither/CLI-TODO_App/blob/main/add_todo.py), [`update_todo.py`](https://github.com/Sachither/CLI-TODO_App/blob/main/update_todo.py), [`delete_todo.py`](https://github.com/Sachither/CLI-TODO_App/blob/main/delete_todo.py) - For other task operations (if you want to expand the app).
+- [`todo_list.txt`](https://github.com/Sachither/CLI-TODO_App/blob/main/todo_list.txt) - Where your tasks are saved.
 
 ## Notes
 - Tasks can't have special characters like `@, #, $, %, etc.`
